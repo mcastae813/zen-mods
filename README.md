@@ -14,7 +14,7 @@ CSS mods for [Zen Browser](https://zen-browser.app/).
 1. In Zen, open `about:support`, find **Profile Folder** and click **Open Folder**.
 2. Create a `chrome` folder there if it doesn't exist.
 3. Copy the mod's `chrome.css` into `chrome/` and give it a descriptive name, e.g. `compact-folders.css`.
-4. Add an import line for it to `chrome/userChrome.css` (create the file if needed):
+4. Add an import line for it at the very top of `chrome/userChrome.css`, above any other rules (create the file if needed). CSS ignores an `@import` that comes after other rules:
 
    ```css
    @import url("compact-folders.css");
