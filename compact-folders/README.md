@@ -9,7 +9,7 @@ Turns closed folders in Zen's sidebar into small icon-only tiles that wrap side 
 - Closed folders (with no active tab inside) become small tiles in a row.
 - Hovering a tile shows the folder's name in a pill under it.
 - Opening a folder, or a folder that holds the active tab, goes back to a full-width row so its tabs have room.
-- Only applies when the sidebar is expanded; compact mode is left alone.
+- Only applies when the sidebar is expanded; the collapsed (icons-only) sidebar is left alone.
 
 ## Settings
 
